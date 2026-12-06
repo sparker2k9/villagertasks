@@ -1,0 +1,14 @@
+Compiling kurizon-client-gameplay v0.1.0 (C:\Users\Sidharth\Pictures\Projects\Kurizon\crates\kurizon-client-gameplay)
+error[E0786]: found invalid metadata files for crate `ash` which `kurizon_client_lib` depends on                     
+ --> crates\kurizon-client-gameplay\src\lib.rs:3:1
+  |
+3 | extern crate kurizon_client_lib as kurizon_client;
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: failed to mmap rmeta metadata: 'C:\Users\Sidharth\Pictures\Projects\Kurizon\target\release\deps\libash-d5595c32081615cb.rmeta'
+  = note: failed to mmap file 'C:\Users\Sidharth\Pictures\Projects\Kurizon\target\release\deps\libash-d5595c32081615cb.rlib': The paging file is too small for this operation to complete. (os error 1455)
+
+For more information about this error, try `rustc --explain E0786`.                                                  
+error: could not compile `kurizon-client-gameplay` (lib) due to 1 previous error                                     
+warning: build failed, waiting for other jobs to finish...
+PS C:\Users\Sidharth\Pictures\Projects\Kurizon>  
